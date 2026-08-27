@@ -1,0 +1,23 @@
+[
+    {
+        "id":1,
+        "derrotas":5.000,
+        "vitorias":1,
+        "nome":"spleff agua biolevs",
+        "empates":0
+    },
+    {
+        "id":2,
+        "derrotas":133,
+        "vitorias":698,
+        "nome":"larbuno miku",
+        "empates":67
+    },
+    {
+        "id":3,
+        "derrotas":"1",
+        "vitorias":5.000,
+        "nome":"time criativo.com.legal",
+        "empates":0
+    }
+]
